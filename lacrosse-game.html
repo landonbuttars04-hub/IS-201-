@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lacrosse Arcade</title>
+    <link rel="stylesheet" href="css/lacrosse-game.css" />
+</head>
+<body>
+    <main class="arcade-shell">
+        <h1>Lacrosse Arcade</h1>
+        <p class="subtitle">Protect your goal. First to 7 wins.</p>
+        <p class="controls">Controls: <strong>W / S</strong> or <strong>Up / Down</strong> to move, hold <strong>Space</strong> to charge power shot.</p>
+
+        <section class="hud">
+            <div>You: <span id="playerScore">0</span></div>
+            <div>CPU: <span id="cpuScore">0</span></div>
+            <div>Power: <span id="powerPercent">0%</span></div>
+            <div id="statusText">Faceoff in progress...</div>
+        </section>
+
+        <section class="meters">
+            <div class="meter-block">
+                <div class="meter-label">Power Shot</div>
+                <div class="meter-track"><div id="powerMeterFill" class="meter-fill"></div></div>
+            </div>
+        </section>
+
+        <div class="canvas-wrap">
+            <canvas id="gameCanvas" width="920" height="520" aria-label="Lacrosse arcade game area"></canvas>
+        </div>
+
+        <div class="actions">
+            <button id="restartButton" type="button">Restart Game</button>
+            <a href="scratch.html">Back to Lacrosse Page</a>
+        </div>
+    </main>
+
+    <script src="js/lacrosse-game.js"></script>
+</body>
+</html>

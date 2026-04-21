@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 20% 20%, #1c2d5a, #110f2d 60%, #07040f);
+  color: #d3ffe0;
+  font-family: "Press Start 2P", "Courier New", monospace;
+}
+
+.arcade-shell {
+  width: min(980px, 96vw);
+  text-align: center;
+  padding: 1.2rem 1rem 1.4rem;
+  border: 3px solid #55ff9f;
+  box-shadow: 0 0 20px rgba(85, 255, 159, 0.45);
+  background: rgba(5, 8, 20, 0.92);
+}
+
+h1 {
+  margin: 0.4rem 0 0.8rem;
+  font-size: clamp(1.1rem, 2.6vw, 1.7rem);
+  color: #afffd2;
+  text-shadow: 0 0 8px rgba(92, 255, 170, 0.75);
+}
+
+.subtitle,
+.controls {
+  margin: 0.2rem 0 0.6rem;
+  font-size: 0.74rem;
+  color: #f3f8ff;
+}
+
+.meters {
+  margin: 0.4rem auto 0.9rem;
+  max-width: 520px;
+}
+
+.meter-block {
+  text-align: left;
+}
+
+.meter-label {
+  font-size: 0.64rem;
+  margin-bottom: 0.35rem;
+}
+
+.meter-track {
+  height: 14px;
+  border: 2px solid #80ffd0;
+  background: rgba(11, 23, 49, 0.85);
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #36ffd2, #b6ff85);
+  transition: width 0.08s linear;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 0.7rem auto;
+  padding: 0.55rem 0.6rem;
+  border: 2px solid #7cffc0;
+  background: rgba(16, 36, 24, 0.35);
+  font-size: 0.68rem;
+}
+
+.canvas-wrap {
+  position: relative;
+  width: fit-content;
+  margin: 0.5rem auto 0.8rem;
+  border: 3px solid #61ffc6;
+}
+
+.canvas-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+}
+
+canvas {
+  display: block;
+  width: min(920px, 92vw);
+  height: auto;
+  background: #09251a;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+button,
+.actions a {
+  border: 2px solid #80ffd0;
+  background: #16213f;
+  color: #d3ffe0;
+  padding: 0.55rem 0.9rem;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
+button:hover,
+.actions a:hover {
+  background: #243565;
+}

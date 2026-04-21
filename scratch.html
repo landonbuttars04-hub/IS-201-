@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lacrosse portfolio and highlights for Landon Buttars" />
+    <meta name="author" content="Landon Buttars" />
+    <title>Landon Buttars - Lacrosse Portfolio</title>
+    <link href="css/scratch.css" rel="stylesheet" />
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="page-title">Lacrosse Portfolio</h1>
+            <p class="page-subtitle">Awards, full game film, highlight clips, and college lacrosse growth data</p>
+            <nav class="top-nav">
+                <a href="index.html">Back to Resume</a>
+                <a href="#gallery">Highlights Gallery</a>
+                <a href="#tableau-viz">Tableau Graph</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="content-card intro-card">
+            <p>I have enjoyed playing lacrosse since I was 8 years old. I played through high school, winning various awards including Offensive MVP of the region, All-State Second Team, and All-Region First Team. I also hold the record for most goals scored in a game and most goals scored in a season.</p>
+        </div>
+
+        <div class="content-card achievements-card" id="awards-list">
+            <h2>Top Achievements</h2>
+            <ol>
+                <li>
+                    Individual honors
+                    <ul>
+                        <li>Offensive MVP of the region</li>
+                        <li>All-State Second Team</li>
+                        <li>All-Region First Team</li>
+                    </ul>
+                </li>
+                <li>
+                    School records
+                    <ul>
+                        <li>Most goals scored in a game</li>
+                        <li>Most goals scored in a season</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="content-card media-card">
+            <h2>Photo</h2>
+            <img class="highlight-photo" src="https://ogden_images.s3.amazonaws.com/www.heraldextra.com/images/2022/05/17205616/Salem-Hills-boys-lacrosse-at-Orem-in-5A-first-round-3-706x938.jpg" alt="Lacrosse game action shot" />
+        </div>
+
+        <div class="content-card media-card" id="video">
+            <h2>Full Game Video</h2>
+            <div class="video-wrap">
+                <iframe
+                    src="https://www.youtube.com/embed/ZVjPH_taOF8"
+                    title="Lacrosse full game video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <div class="content-card media-card" id="gallery">
+            <h2>Highlights Gallery</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <h3>Highlight 1</h3>
+                    <video controls preload="metadata">
+                        <source src="videos/IMG_2279.mp4" type="video/mp4" />
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="highlight-card">
+                    <h3>Highlight 2</h3>
+                    <video controls preload="metadata">
+                        <source src="videos/IMG_6699.mp4" type="video/mp4" />
+                        <source src="videos/IMG_6699.mov" type="video/quicktime" />
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+            <a class="jump-link" href="#top">Back to top</a>
+        </div>
+
+        <div class="content-card media-card" id="tableau-viz">
+            <h2>Growth of College Lacrosse by Division</h2>
+            <div class="tableauPlaceholder" id="viz1776543191215" style="position: relative">
+                <noscript>
+                    <a href="#"><img alt="Sheet 1" src="https://public.tableau.com/static/images/Gr/GrowthofCollegeLacrossebyDivision/Sheet1/1_rss.png" style="border: none" /></a>
+                </noscript>
+                <object class="tableauViz" style="display: none;">
+                    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                    <param name="embed_code_version" value="3" />
+                    <param name="site_root" value="" />
+                    <param name="name" value="GrowthofCollegeLacrossebyDivision/Sheet1" />
+                    <param name="tabs" value="no" />
+                    <param name="toolbar" value="yes" />
+                    <param name="static_image" value="https://public.tableau.com/static/images/Gr/GrowthofCollegeLacrossebyDivision/Sheet1/1.png" />
+                    <param name="animate_transition" value="yes" />
+                    <param name="display_static_image" value="yes" />
+                    <param name="display_spinner" value="yes" />
+                    <param name="display_overlay" value="yes" />
+                    <param name="display_count" value="yes" />
+                    <param name="language" value="en-US" />
+                </object>
+            </div>
+            <script type="text/javascript">
+                var divElement = document.getElementById("viz1776543191215");
+                var vizElement = divElement.getElementsByTagName("object")[0];
+                vizElement.style.width = "100%";
+                vizElement.style.height = (divElement.offsetWidth * 0.75) + "px";
+                var scriptElement = document.createElement("script");
+                scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+        </div>
+
+        <div class="content-card game-link-card">
+            <h2>Arcade Bonus</h2>
+            <p>Ready for something fun? Jump into a retro-style lacrosse goalie showdown.</p>
+            <a class="game-button" href="lacrosse-game.html">Play Lacrosse Arcade Game</a>
+        </div>
+    </main>
+</body>
+</html>
